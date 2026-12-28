@@ -7,8 +7,11 @@ A collection of whitebox Blender models of Star Citizen ships, one folder per sh
 | 舰船 Ship | 内容 Contents | 文件 File |
 |---|---|---|
 | [铁砧 奥丁 Anvil Odin](anvil-odin/) | 外观、武器收放动画、16 间内构<br>Exterior, folding weapons, 16 interior spaces | [36 MB .blend](anvil-odin/anvil_odin_whitebox.blend) |
+| [联合外域 开拓者 CNOU Pioneer](cnou-pioneer/) | 外观、主要舱室和走廊<br>Exterior, main rooms and corridors | [25 MB .blend](cnou-pioneer/cnou_pioneer_whitebox.blend) |
 
 [![Anvil Odin](anvil-odin/images/exterior.jpg)](anvil-odin/)
+
+[![CNOU Pioneer](cnou-pioneer/images/exterior.jpg)](cnou-pioneer/)
 
 每个文件夹里的说明写了怎么用、哪些部分是估计的。
 Each folder has its own readme with usage notes and a list of what is estimated.
