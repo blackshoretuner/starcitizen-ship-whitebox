@@ -8,7 +8,7 @@ A collection of whitebox Blender models of Star Citizen ships, one folder per sh
 |---|---|---|
 | [铁砧 奥丁 Anvil Odin](anvil-odin/) | 外观、武器收放动画、16 间内构<br>Exterior, folding weapons, 16 interior spaces | [36 MB .blend](anvil-odin/anvil_odin_whitebox.blend) |
 | [联合外域 开拓者 CNOU Pioneer](cnou-pioneer/) | 外观、主要舱室和走廊<br>Exterior, main rooms and corridors | [25 MB .blend](cnou-pioneer/cnou_pioneer_whitebox.blend) |
-| [德雷克 海妖 Drake Kraken](drake-kraken/) | 外观、9 间舱室<br>Exterior, 9 rooms | [55 MB .blend](drake-kraken/drake_kraken_whitebox.blend) |
+| [德雷克 海妖 Drake Kraken](drake-kraken/) | 外观、9 间舱室<br>Exterior, 9 rooms | [51 MB .blend](drake-kraken/drake_kraken_whitebox.blend) |
 
 [![Anvil Odin](anvil-odin/images/exterior.jpg)](anvil-odin/)
 
